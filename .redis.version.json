@@ -1,5 +1,5 @@
 {
-	"release_tag": "8.10.3",
-	"redis_download_url": "https://github.com/redis/redis/releases/download/8.10.3/redis-full.tar.gz",
-	"redis_download_sha": "5e0c00ed77f789fb1a4a30f1fbb58a793cc88c41c0f11f0e38e1b4f192991188"
+	"release_tag": "8.10.4",
+	"redis_download_url": "https://github.com/redis/redis/releases/download/8.10.4/redis-full.tar.gz",
+	"redis_download_sha": "76288ff395ba8fb76496115ba2f795e8ab552c7c2af4134f63e4c4669b9abb40"
 }
