@@ -14,9 +14,9 @@ RUN set -eux; \
 	; \
 	rm -rf /var/lib/apt/lists/*
 
-ENV REDIS_VERSION=8.8.4
-ARG REDIS_DOWNLOAD_URL=https://github.com/redis/redis/archive/refs/tags/8.8.4.tar.gz
-ARG REDIS_DOWNLOAD_SHA=78fc7904efc3275c25e3a931b777c55a89e37b1707cf740413301f1dfd123d9c
+ENV REDIS_VERSION=8.8.5
+ARG REDIS_DOWNLOAD_URL=https://github.com/redis/redis/archive/refs/tags/8.8.5.tar.gz
+ARG REDIS_DOWNLOAD_SHA=f295721e49d6ef12ab9536d8ee1a45c83baf48e01ff906e9d1da653218516712
 
 RUN set -eux; \
 	\
