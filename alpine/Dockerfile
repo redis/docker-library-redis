@@ -14,9 +14,9 @@ RUN set -eux; \
 # we need setpriv package as busybox provides very limited functionality
 		setpriv \
 	;
-ENV REDIS_VERSION=8.2.11
-ARG REDIS_DOWNLOAD_URL=https://github.com/redis/redis/archive/refs/tags/8.2.11.tar.gz
-ARG REDIS_DOWNLOAD_SHA=921fa6d9210d7012782861b256e2fca18cff7d71a62c27693c293bd626def4b4
+ENV REDIS_VERSION=8.2.12
+ARG REDIS_DOWNLOAD_URL=https://github.com/redis/redis/archive/refs/tags/8.2.12.tar.gz
+ARG REDIS_DOWNLOAD_SHA=daa071e4efdcac4ccdadcfcb7021f973ce162455177f4d4795f2ceb7e883b796
 RUN set -eux; \
 	\
 	apk add --no-cache --virtual .build-deps \
