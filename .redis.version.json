@@ -1,5 +1,5 @@
 {
-	"release_tag": "8.2.12",
-	"redis_download_url": "https://github.com/redis/redis/archive/refs/tags/8.2.12.tar.gz",
-	"redis_download_sha": "daa071e4efdcac4ccdadcfcb7021f973ce162455177f4d4795f2ceb7e883b796"
+	"release_tag": "8.2.13",
+	"redis_download_url": "https://github.com/redis/redis/archive/refs/tags/8.2.13.tar.gz",
+	"redis_download_sha": "7d5a9f71bd052e4657daa911f8fe18fc18bbeaad4e4b0481870d5fd9dd36aa2a"
 }
