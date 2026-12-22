@@ -95,6 +95,7 @@ RUN set -eux; \
 	\
 	export BUILD_TLS=yes; \
 	export BUILD_COMPRESSION=yes; \
+	export REDIS_LDFLAGS="-Wl,-z,relro,-z,now"; \
 	if [ "$BUILD_WITH_MODULES" = "yes" ]; then \
 		export LTO=1; \
 # make deploy/build.sh bypass modules/Makefile, so install the pinned Rust toolchain here
